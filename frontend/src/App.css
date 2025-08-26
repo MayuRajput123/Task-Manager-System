@@ -1,0 +1,120 @@
+/* General Body Styles */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Main App Container */
+.App {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 25px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+}
+
+header h1 {
+  text-align: center;
+  color: #1a253c;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+input[type="text"] {
+  flex-grow: 1;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.2s;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+form button {
+  background-color: #007bff;
+  color: white;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+/* Task Sections */
+.task-container {
+  margin-top: 20px;
+}
+
+.task-container h3 {
+  color: #555;
+  border-bottom: 2px solid #f0f2f5;
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+}
+
+/* Task List Styling */
+.task-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  transition: background-color 0.2s;
+}
+
+li:hover {
+  background-color: #f8f9fa;
+}
+
+li span {
+  cursor: pointer;
+  flex-grow: 1;
+  text-align: left;
+}
+
+li button {
+  background-color: #dc3545;
+  color: white;
+  margin-left: 10px;
+  opacity: 0.8;
+}
+
+li button:hover {
+  opacity: 1;
+}
+
+/* Style for a completed task */
+li span.completed {
+  text-decoration: line-through;
+  color: #888;
+}
